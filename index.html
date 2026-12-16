@@ -1,11 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<title>gutos.org</title>
-<meta http-equiv="refresh" content="0; url=https://www.gutos.org/">
-<link rel="canonical" href="https://www.gutos.org/">
-<link rel="icon" type="image/svg+xml" href="images/gutos-favicon.svg">
-</head>
-<body><a href="https://www.gutos.org/">gutos.org</a></body>
+
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Research Station | Simple tools for UX research</title>
+      <meta name="description" content="Simple tools for UX research: Heuristic Eval, Usability Lab and Findings Hub for iPhone, iPad and Mac, by GUTOS LLC.">
+      <link rel="icon" type="image/svg+xml" href="images/research-favicon.svg">
+      <style>
+        :root { color-scheme: light dark;
+          --bg: #F5F6FA; --card: #FFFFFF; --ink: #1E3A66; --text: #2C2C2E; --sub: #48484A; --line: #E3E6EE;
+          --he: #F08484; --ul: #EEC654; --fh: #AB96EC; --blue: #ABC7F3; --green: #B0E1C2; }
+        @media (prefers-color-scheme: dark) {
+          :root { --bg: #1C1C1E; --card: #2C2C2E; --ink: #E5E5EA; --text: #E5E5EA; --sub: #AEAEB2; --line: #3A3A3C;
+            --he: #F69898; --ul: #F6D87F; --fh: #C1B1F5; --blue: #9FBFF2; --green: #9AD7B6; }
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+        a { color: var(--ink); }
+        .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem; }
+        .top { display: flex; justify-content: flex-end; padding: 1.25rem 0; font-size: .85rem; }
+        .top a { color: var(--sub); text-decoration: none; }
+        .top a:hover { color: var(--ink); }
+        .hero { padding: 2.5rem 0 3rem; }
+        .hero .lockup { width: min(100%, 520px); height: auto; display: block; margin-left: -.35rem; }
+        .hero p { max-width: 36rem; font-size: 1.15rem; line-height: 1.55; color: var(--sub); margin: 1.25rem 0 0; }
+        .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; padding-bottom: 3.5rem; }
+        .app { position: relative; display: flex; flex-direction: column; gap: .9rem; background: var(--card); border-radius: 24px; padding: 1.75rem; box-shadow: 0 1px 2px rgba(30,58,102,.06), 0 8px 24px rgba(30,58,102,.07); overflow: hidden; }
+        .app::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--accent); }
+        .app.he { --accent: var(--he); } .app.ul { --accent: var(--ul); } .app.fh { --accent: var(--fh); }
+        .app .icon { width: 72px; height: 72px; display: block; }
+        .app .title { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem; }
+        .app h2 { font-size: 1.35rem; font-weight: 700; letter-spacing: -.01em; color: var(--ink); margin: 0; }
+        .app p { font-size: 1rem; line-height: 1.55; margin: 0; }
+        .status { display: inline-flex; align-items: center; gap: .4rem; font-size: .75rem; font-weight: 600; color: var(--sub); padding: .2rem .6rem; border-radius: 999px; background: color-mix(in srgb, var(--accent) 22%, transparent); }
+        .status::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; background: var(--accent); }
+        .links { margin-top: auto; padding-top: .5rem; display: flex; flex-wrap: wrap; gap: 1.25rem; font-size: .92rem; font-weight: 600; }
+        .links a { text-decoration: none; border-bottom: 2px solid var(--accent); }
+        .links a:hover { color: var(--sub); }
+        footer { border-top: 1px solid var(--line); padding: 1.25rem 0 2.5rem; font-size: .85rem; color: var(--sub); }
+        footer a { color: var(--sub); text-decoration: none; }
+        footer a:hover { color: var(--ink); }
+      </style>
+   </head>
+
+   <body>
+      <div class="wrap">
+        <header class="top">
+          <a href="https://www.gutos.org/">by GUTOS LLC &rarr;</a>
+        </header>
+
+        <div class="hero">
+          <h1 style="margin:0">
+            <picture><source srcset="images/apps/lockup-dark.svg" media="(prefers-color-scheme: dark)"><img class="lockup" src="images/apps/lockup-light.svg" alt="Research Station: Simple tools for UX research" width="520" height="120"></picture>
+          </h1>
+          <p>Three apps for iPhone, iPad and Mac. Your files stay on your device, and you share them by email, AirDrop or Messages. No accounts, no tracking.</p>
+        </div>
+
+        <main class="apps">
+          <article class="app he">
+            <picture><source srcset="images/apps/heuristic-eval-dark.svg" media="(prefers-color-scheme: dark)"><img class="icon" src="images/apps/heuristic-eval-light.svg" alt=""></picture>
+            <div class="title">
+              <h2>Heuristic Eval</h2>
+              <span class="status">Coming soon</span>
+            </div>
+            <p>Run heuristic evaluations of an app or website, rate each issue by severity, and combine the ratings from several evaluators.</p>
+            <div class="links">
+              <a href="heuristic-eval/support/">Support</a>
+              <a href="heuristic-eval/privacy/">Privacy policy</a>
+            </div>
+          </article>
+          <article class="app ul">
+            <picture><source srcset="images/apps/usability-lab-dark.svg" media="(prefers-color-scheme: dark)"><img class="icon" src="images/apps/usability-lab-light.svg" alt=""></picture>
+            <div class="title">
+              <h2>Usability Lab</h2>
+              <span class="status">Coming soon</span>
+            </div>
+            <p>Plan and run usability tests, take notes for each participant, and turn them into findings.</p>
+            <div class="links">
+              <a href="usability-lab/support/">Support</a>
+              <a href="usability-lab/privacy/">Privacy policy</a>
+            </div>
+          </article>
+          <article class="app fh">
+            <picture><source srcset="images/apps/findings-hub-dark.svg" media="(prefers-color-scheme: dark)"><img class="icon" src="images/apps/findings-hub-light.svg" alt=""></picture>
+            <div class="title">
+              <h2>Findings Hub</h2>
+              <span class="status">Coming soon</span>
+            </div>
+            <p>Bring findings from Heuristic Eval, Usability Lab and other research together on one board and decide what to fix.</p>
+            <div class="links">
+              <a href="findings-hub/support/">Support</a>
+              <a href="findings-hub/privacy/">Privacy policy</a>
+            </div>
+          </article>
+        </main>
+
+        <footer>
+          <a href="https://www.gutos.org/">gutos.org</a>
+        </footer>
+      </div>
+   </body>
 </html>

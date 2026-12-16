@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 6 86 86" width="86" height="86">
+<style>.l{stroke:#1E3A66}.f{fill:#EE9595}@media (prefers-color-scheme: dark){.l{stroke:#E5E5EA}.f{fill:#F4A6A6}}</style>
+<defs><clipPath id="m"><rect x="8" y="8" width="52" height="52" rx="14"/></clipPath></defs>
+<rect class="l" x="10" y="10" width="48" height="48" rx="12" fill="none" stroke-width="5"/>
+<circle class="l" cx="62" cy="62" r="27" fill="none" stroke-width="5"/>
+<circle class="f" cx="62" cy="62" r="27" clip-path="url(#m)"/>
+</svg>
