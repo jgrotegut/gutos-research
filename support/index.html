@@ -49,19 +49,18 @@
         .doc .dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; margin-right: .45rem; vertical-align: .1em; }
         .doc .updated { color: var(--sub); font-size: .9rem; margin-top: 1.25rem; }
         .back { display: inline-block; margin: 0 0 2rem; font-size: .92rem; font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--blue); }
-        .sublockup { width: min(100%, 420px); height: auto; display: block; margin-left: -.3rem; }
-        .page-title { font-size: 2rem; font-weight: 700; color: var(--ink); letter-spacing: -.02em; margin: 1.5rem 0 .5rem; }
-        .page-intro { color: var(--sub); font-size: 1.1rem; line-height: 1.55; max-width: 40rem; margin: 0 0 2rem; }
-        .toc { display: flex; gap: 1.25rem; margin: 0 0 1.5rem; font-weight: 600; font-size: .95rem; }
+        .page-title { font-size: 2rem; font-weight: 700; color: var(--ink); letter-spacing: -.02em; margin: 2rem 0 0; }
+        .hero .page-intro { margin-top: .5rem; }
+        .toc { display: flex; gap: 1.25rem; margin: 1.25rem 0 0; font-weight: 600; font-size: .95rem; }
         .toc a { text-decoration: none; border-bottom: 2px solid var(--blue); }
       </style>
    </head>
 
    <body>
       <div class="wrap">
-        <div class="hero" style="padding-bottom:1rem">
-          <a href="../"><picture><source srcset="../images/apps/lockup-dark.svg" media="(prefers-color-scheme: dark)"><img class="sublockup" src="../images/apps/lockup-light.svg" alt="Research Station: Simple tools for UX research" width="520" height="120"></picture></a>
-          <h1 class="page-title">Support and privacy</h1>
+        <div class="hero">
+          <h1 style="margin:0"><a href="../" aria-label="Research Station home"><picture><source srcset="../images/apps/lockup-dark.svg" media="(prefers-color-scheme: dark)"><img class="lockup" src="../images/apps/lockup-light.svg" alt="Research Station: Simple tools for UX research" width="520" height="120"></picture></a></h1>
+          <h2 class="page-title">Support and privacy</h2>
           <p class="page-intro">For Heuristic Eval, Usability Lab and Findings Hub on iPhone, iPad and Mac.</p>
           <nav class="toc"><a href="#support">Support</a><a href="#privacy">Privacy policy</a></nav>
         </div>
