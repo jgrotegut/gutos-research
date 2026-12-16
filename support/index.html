@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Support and privacy | Research Station</title>
+      <meta name="description" content="Support and privacy policy for the Research Station apps: Heuristic Eval, Usability Lab and Findings Hub, by GUTOS LLC.">
+      <link rel="icon" type="image/svg+xml" href="../images/research-favicon.svg">
+      <style>
+        :root { color-scheme: light dark;
+          --bg: #F5F6FA; --card: #FFFFFF; --ink: #1E3A66; --text: #2C2C2E; --sub: #48484A; --line: #E3E6EE;
+          --he: #F08484; --ul: #EEC654; --fh: #AB96EC; --blue: #ABC7F3; --green: #B0E1C2; }
+        @media (prefers-color-scheme: dark) {
+          :root { --bg: #1C1C1E; --card: #2C2C2E; --ink: #E5E5EA; --text: #E5E5EA; --sub: #AEAEB2; --line: #3A3A3C;
+            --he: #F69898; --ul: #F6D87F; --fh: #C1B1F5; --blue: #9FBFF2; --green: #9AD7B6; }
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+        a { color: var(--ink); }
+        .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem; }
+        .hero { padding: 3.5rem 0 3rem; }
+        .hero .lockup { width: min(100%, 520px); height: auto; display: block; margin-left: -.35rem; }
+        .hero p { max-width: 44rem; font-size: 1.15rem; line-height: 1.55; color: var(--sub); margin: 1.25rem 0 0; }
+        .apps { display: grid; grid-template-columns: 1fr; gap: 1.25rem; padding-bottom: 3.5rem; }
+        @media (min-width: 860px) { .apps { grid-template-columns: repeat(3, 1fr); } }
+        .app { position: relative; display: flex; flex-direction: column; gap: .9rem; background: var(--card); border-radius: 24px; padding: 1.75rem; box-shadow: 0 1px 2px rgba(30,58,102,.06), 0 8px 24px rgba(30,58,102,.07); overflow: hidden; }
+        .app::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--accent); }
+        .app.he { --accent: var(--he); } .app.ul { --accent: var(--ul); } .app.fh { --accent: var(--fh); }
+        .app .icon { width: 72px; height: 72px; display: block; }
+        .app .title { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem; }
+        .app h2 { font-size: 1.35rem; font-weight: 700; letter-spacing: -.01em; color: var(--ink); margin: 0; }
+        .app p { font-size: 1rem; line-height: 1.55; margin: 0; }
+        .status { display: inline-flex; align-items: center; gap: .4rem; font-size: .75rem; font-weight: 600; color: var(--sub); padding: .2rem .6rem; border-radius: 999px; background: color-mix(in srgb, var(--accent) 22%, transparent); }
+        .status::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; background: var(--accent); }
+        .works { font-size: .88rem !important; line-height: 1.5 !important; color: var(--sub); }
+        .works span { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); margin-bottom: .2rem; }
+        .links { margin-top: auto; padding-top: .5rem; display: flex; flex-wrap: wrap; gap: 1.25rem; font-size: .92rem; font-weight: 600; }
+        .links a { text-decoration: none; border-bottom: 2px solid var(--accent); }
+        .links a:hover { color: var(--sub); }
+        footer { border-top: 1px solid var(--line); padding: 1.25rem 0 2.5rem; font-size: .85rem; color: var(--sub); }
+        footer .legal { display: inline-flex; align-items: center; gap: .5rem; }
+        footer .gutos-mark { width: 16px; height: 16px; flex: none; }
+        .doc { background: var(--card); border-radius: 24px; padding: 2rem 2rem 1.5rem; box-shadow: 0 1px 2px rgba(30,58,102,.06), 0 8px 24px rgba(30,58,102,.07); margin-bottom: 1.25rem; max-width: 48rem; }
+        .doc h2 { font-size: 1.5rem; font-weight: 700; color: var(--ink); margin: 0 0 1rem; letter-spacing: -.01em; }
+        .doc h3 { font-size: 1.05rem; font-weight: 700; color: var(--ink); margin: 1.5rem 0 .4rem; }
+        .doc p, .doc li { font-size: 1rem; line-height: 1.6; margin: 0 0 .8rem; }
+        .doc ul { padding-left: 1.25rem; margin: 0 0 .8rem; }
+        .doc .dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; margin-right: .45rem; vertical-align: .1em; }
+        .doc .updated { color: var(--sub); font-size: .9rem; margin-top: 1.25rem; }
+        .back { display: inline-block; margin: 0 0 2rem; font-size: .92rem; font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--blue); }
+        .sublockup { width: min(100%, 420px); height: auto; display: block; margin-left: -.3rem; }
+        .page-title { font-size: 2rem; font-weight: 700; color: var(--ink); letter-spacing: -.02em; margin: 1.5rem 0 .5rem; }
+        .page-intro { color: var(--sub); font-size: 1.1rem; line-height: 1.55; max-width: 40rem; margin: 0 0 2rem; }
+        .toc { display: flex; gap: 1.25rem; margin: 0 0 1.5rem; font-weight: 600; font-size: .95rem; }
+        .toc a { text-decoration: none; border-bottom: 2px solid var(--blue); }
+      </style>
+   </head>
+
+   <body>
+      <div class="wrap">
+        <div class="hero" style="padding-bottom:1rem">
+          <a href="../"><picture><source srcset="../images/apps/lockup-dark.svg" media="(prefers-color-scheme: dark)"><img class="sublockup" src="../images/apps/lockup-light.svg" alt="Research Station: Simple tools for UX research" width="520" height="120"></picture></a>
+          <h1 class="page-title">Support and privacy</h1>
+          <p class="page-intro">For Heuristic Eval, Usability Lab and Findings Hub on iPhone, iPad and Mac.</p>
+          <nav class="toc"><a href="#support">Support</a><a href="#privacy">Privacy policy</a></nav>
+        </div>
+
+        <main>
+          <section class="doc" id="support">
+            <h2>Support</h2>
+            <p>For help, questions or to report a problem with any Research Station app, email <a href="mailto:info@gutos.org">info@gutos.org</a>. It helps to include:</p>
+            <ul>
+              <li>which app, and its version (in Settings, under About)</li>
+              <li>your device and its iOS, iPadOS or macOS version</li>
+              <li>what you did and what happened, with a screenshot if you can</li>
+            </ul>
+            <p>Please don&rsquo;t send real participant names or other personal data about the people you research.</p>
+          </section>
+
+          <section class="doc" id="privacy">
+            <h2>Privacy policy</h2>
+            <p>Heuristic Eval, Usability Lab and Findings Hub are made by GUTOS LLC.</p>
+            <p>The apps do not collect, store or share any personal data. There are no accounts, no ads, no analytics and no tracking, and the apps do not send anything to us or to anyone else.</p>
+            <p>Your files are saved on your device, in each app&rsquo;s folder in Files (Finder on a Mac). They leave your device only when you choose to share them, for example by email, AirDrop or Messages. If your device syncs or backs up those folders to iCloud, Apple&rsquo;s handling of them is covered by <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s own privacy policy</a>.</p>
+            <h3><span class="dot" style="background:var(--he)"></span>Heuristic Eval</h3>
+            <p>If you take a photo with the camera to add to an evaluation, the photo is saved only inside that evaluation file. Camera access is used for nothing else.</p>
+            <h3><span class="dot" style="background:var(--ul)"></span>Usability Lab</h3>
+            <p>Participants are recorded by code (P1, P2 and so on), not by name. Anything else you type about a participant stays in your file on your device.</p>
+            <h3><span class="dot" style="background:var(--fh)"></span>Findings Hub</h3>
+            <p>Findings Hub reads only the findings files you choose to open. Your boards are saved on your device like the other apps&rsquo; files.</p>
+            <p>Questions: <a href="mailto:info@gutos.org">info@gutos.org</a></p>
+            <p class="updated">Last updated: December 16, 2026</p>
+          </section>
+        </main>
+
+        <footer>
+          <span class="legal"><svg class="gutos-mark" viewBox="12 12 40 40" aria-hidden="true" focusable="false"><path d="M22.667 52H17.333V49.333H22.667V52ZM28 52H25.333V49.333H28V52ZM52 44H46.667V46.667H44V52H41.333V41.333H52V44ZM52 49.333H49.333V52H46.667V46.667H52V49.333ZM49.333 17.333H41.333V20H38.667V22.667H36V28H33.333V30.667H30.667V33.333H28V36H22.667V38.667H20V41.333H17.333V49.333H14.667V38.667H17.333V36H20V33.333H25.333V30.667H28V28H30.667V25.333H33.333V20H36V17.333H38.667V14.667H49.333V17.333ZM25.333 49.333H22.667V46.667H25.333V49.333ZM30.667 49.333H28V46.667H30.667V49.333ZM38.667 30.667H41.333V33.333H38.667V36H41.333V33.333H46.667V36H49.333V38.667H41.333V41.333H38.667V49.333H36V46.667H33.333V41.333H36V38.667H33.333V41.333H30.667V38.667H28V36H30.667V33.333H33.333V36H36V33.333H33.333V30.667H36V28H38.667V30.667ZM28 46.667H25.333V44H28V46.667ZM30.667 44H28V41.333H30.667V44ZM25.333 30.667H20V25.333H25.333V30.667ZM44 30.667H41.333V28H44V30.667ZM49.333 30.667H46.667V28H49.333V30.667ZM46.667 28H44V25.333H46.667V28ZM52 28H49.333V25.333H52V28ZM17.333 25.333H12V22.667H17.333V25.333ZM30.667 25.333H25.333V20H30.667V25.333ZM49.333 25.333H46.667V22.667H49.333V25.333ZM52 22.667H49.333V17.333H52V22.667ZM25.333 17.333H22.667V12H25.333V17.333Z" fill="currentColor"/></svg>&copy; 2026 GUTOS LLC</span>
+        </footer>
+      </div>
+   </body>
+</html>
