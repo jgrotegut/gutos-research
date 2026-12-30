@@ -10,10 +10,10 @@
       <style>
         :root { color-scheme: light dark;
           --bg: #F5F6FA; --card: #FFFFFF; --ink: #1E3A66; --text: #2C2C2E; --sub: #48484A; --line: #E3E6EE;
-          --he: #F08484; --ul: #EEC654; --fh: #AB96EC; --blue: #ABC7F3; --green: #B0E1C2; }
+          --he: #F08484; --ul: #EEC654; --fh: #AB96EC; --sd: #EBA6D5; --blue: #ABC7F3; --green: #B0E1C2; }
         @media (prefers-color-scheme: dark) {
           :root { --bg: #1C1C1E; --card: #2C2C2E; --ink: #E5E5EA; --text: #E5E5EA; --sub: #AEAEB2; --line: #3A3A3C;
-            --he: #F69898; --ul: #F6D87F; --fh: #C1B1F5; --blue: #9FBFF2; --green: #9AD7B6; }
+            --he: #F69898; --ul: #F6D87F; --fh: #C1B1F5; --sd: #F2B4DE; --blue: #9FBFF2; --green: #9AD7B6; }
         }
         * { box-sizing: border-box; }
         body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
@@ -27,7 +27,7 @@
         @media (min-width: 860px) { .apps .app { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: .9rem; align-content: start; } .app .works { margin-top: 0 !important; } }  /* the four parts of each card share row heights, so the Works with labels line up */
         .app { position: relative; display: flex; flex-direction: column; gap: .9rem; background: var(--card); border-radius: 24px; padding: 1.75rem; box-shadow: 0 1px 2px rgba(30,58,102,.06), 0 8px 24px rgba(30,58,102,.07); overflow: hidden; }
         .app::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 10px; background: var(--accent); }
-        .app.he { --accent: var(--he); } .app.ul { --accent: var(--ul); } .app.fh { --accent: var(--fh); }
+        .app.he { --accent: var(--he); } .app.ul { --accent: var(--ul); } .app.fh { --accent: var(--fh); } .app.sd { --accent: var(--sd); }
         .app .icon { width: 72px; height: 72px; display: block; }
         .app .title { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem; }
         .app h2 { font-size: 1.35rem; font-weight: 700; letter-spacing: -.01em; color: var(--ink); margin: 0; }
@@ -40,6 +40,8 @@
         .links a { text-decoration: none; border-bottom: 2px solid var(--accent); }
         .links a:hover { color: var(--sub); }
         .ai-note { max-width: 44rem; font-size: .85rem; line-height: 1.5; color: var(--sub); margin: -1.5rem 0 1.75rem; }  /* a footnote to the cards */
+        .next { padding-bottom: 2.5rem; }  /* the app after the first three: one wide card */
+        @media (min-width: 860px) { .next .app { display: grid; grid-template-columns: 72px 1fr 17.33rem; column-gap: 1.75rem; row-gap: .6rem; } .next .title { grid-column: 2; } .next .about { grid-column: 2; } .next .works { grid-column: 3; padding-top: .2rem; } }
         .suite-links { display: flex; gap: 1.5rem; margin: 0 0 2.5rem; font-size: .95rem; font-weight: 600; }
         .suite-links a { text-decoration: none; border-bottom: 2px solid var(--blue); }
         footer { border-top: 1px solid var(--line); padding: 1.25rem 0 2.5rem; font-size: .85rem; color: var(--sub); }
@@ -88,6 +90,18 @@
         </main>
 
         <p class="ai-note">AI is optional. Before you share with an AI app, the apps replace any names, emails and phone numbers they find, and you can check the changes.</p>
+
+        <section class="next">
+          <article class="app sd">
+            <picture><source srcset="images/apps/sorting-desk-dark.svg" media="(prefers-color-scheme: dark)"><img class="icon" src="images/apps/sorting-desk-light.svg" alt=""></picture>
+            <div class="title">
+              <h2>Sorting Desk</h2>
+              <span class="status">In the works</span>
+            </div>
+            <p class="about">See how people expect things to be organized before you build the menu. Have them sort cards into groups, turn the groups into a menu, and test whether people can find things in it. Then see what they agree on and which cards have no clear home.</p>
+            <p class="works"><span>Works with</span> Text lists and CSV spreadsheets &middot; Keynote, PowerPoint and PDF &middot; Findings Hub &middot; AI apps</p>
+          </article>
+        </section>
 
         <p class="suite-links"><a href="support/">Support</a><a href="support/#privacy">Privacy policy</a></p>
 
